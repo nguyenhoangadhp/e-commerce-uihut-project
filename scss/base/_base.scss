@@ -1,0 +1,30 @@
+@use "../abstracts";
+
+*,
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: Roboto Slab, sans-serif;
+    color: var(--primary-text-color);
+}
+
+:root {
+    --primary-color: #ffee00;
+    --second-color: #434ec4;
+    --primary-text-color: #0b0d21;
+    --desc-text-color: #686977;
+    --desc-second-text-color: #83848c;
+    --bg-color: #fdf0df;
+}
+
+a {
+    text-decoration: none;
+}
