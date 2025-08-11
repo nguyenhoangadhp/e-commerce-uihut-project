@@ -142,20 +142,119 @@ html {
 body {
   font-size: 1.6rem;
   font-family: Roboto Slab, sans-serif;
-  color: var(--primary-text-color);
 }
 
 :root {
-  --primary-color: #ffee00;
-  --second-color: #434ec4;
-  --primary-text-color: #0b0d21;
-  --desc-text-color: #686977;
-  --desc-second-text-color: #83848c;
-  --bg-color: #fdf0df;
+  --text-color-white: #fff;
+  --text-color-dark: #131717;
+  --text-color-light: #566363;
+  --text-color-lighter: #889595;
+  --text-color-lighter2: #a6b6b6;
+  --shape-color-white: #fff;
+  --shape-color-dark: #131717;
+  --shape-color-dark-green: #00383c;
+  --shape-color-green: #005d63;
+  --shape-color-green2: #1e787d;
+  --shape-color-yellow: #ffd44d;
+  --shape-color-yellow-light: #edd08f;
+  --shape-color-yellow-lighter: #f1deb4;
+  --shape-color-orange: #f86624;
+  --shape-color-dark-grey: #404b4b;
+  --shape-color-grey: #c4d1d0;
 }
 
 a {
   text-decoration: none;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Manrope;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 166.667%;
+}
+.btn-ad-cart {
+  padding: 15px 141px;
+}
+.btn-ad-cart--outline {
+  border: 1px solid var(--shape-color-green);
+  background: var(--shape-color-white);
+  color: var(--shape-color-green);
+}
+.btn-ad-cart--dark-green {
+  background: var(--shape-color-dark-green);
+  color: var(--text-color-white);
+}
+.btn-ad-cart--green {
+  background: var(--shape-color-green);
+  color: var(--text-color-white);
+}
+.btn-brow {
+  padding: 15px 141px;
+}
+.btn-brow--outline {
+  border: 1px solid var(--shape-color-green);
+  background: var(--shape-color-white);
+  color: var(--shape-color-green);
+}
+.btn-brow--dark-green {
+  background: var(--shape-color-dark-green);
+  color: var(--text-color-white);
+}
+.btn-brow--green {
+  background: var(--shape-color-green);
+  color: var(--text-color-white);
+}
+
+.heading {
+  color: var(--Text-Color-Dark, #131717);
+}
+.heading--primary {
+  font-family: Roboto Slab;
+  font-size: 5.8rem;
+  font-weight: 700;
+  line-height: 117.241%;
+}
+.heading--second {
+  font-family: Roboto Slab;
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 123.81%;
+}
+.heading--third {
+  font-family: Manrope;
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 141.667%;
+}
+.heading--fourth {
+  font-family: Manrope;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.parag {
+  color: var(--text-color-dark);
+  font-family: Manrope;
+}
+.parag--p1 {
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 166.667%;
+}
+.parag--p2 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 175%;
+}
+.parag--p3 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 171.429%;
 }
 
 .row > *, .container-fluid, .container {
